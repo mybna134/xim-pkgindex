@@ -59,7 +59,7 @@ package = {
     xpm = {
         linux = {
             source = "https://get.helm.sh/helm-v${version}-linux-${arch_alias}.tar.gz",
-            ["latest"] = { ref = "4.3.2" },
+            ["latest"] = { ref = "4.3.3" },
             ["4.3.2"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -67,10 +67,20 @@ package = {
                     aarch64 = "df31cb61680ef728f82c770e5280dd565617bee6b039d37e85c677288be4bbb0",
                 },
             },
+            ["4.3.3"] = {
+                x86_64 = {
+                    url = "https://get.helm.sh/helm-v4.3.3-linux-amd64.tar.gz",
+                    sha256 = "6cdf79e68da335e67f615c89c9ff090ff4733dbfef5ee8fd5f93ffbdd7460656",
+                },
+                aarch64 = {
+                    url = "https://get.helm.sh/helm-v4.3.3-linux-arm64.tar.gz",
+                    sha256 = "4df87b2eb63600185b960efb3eb16524e4cc50a0165555943639fae4ca462637",
+                },
+            },
         },
         macosx = {
             source = "https://get.helm.sh/helm-v${version}-darwin-${arch_alias}.tar.gz",
-            ["latest"] = { ref = "4.3.2" },
+            ["latest"] = { ref = "4.3.3" },
             ["4.3.2"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -78,15 +88,35 @@ package = {
                     aarch64 = "6f3421de3a8cc2ac578c8cfb33b8edde290dde2871bc1bab12e24f2e5caeaa90",
                 },
             },
+            ["4.3.3"] = {
+                x86_64 = {
+                    url = "https://get.helm.sh/helm-v4.3.3-darwin-amd64.tar.gz",
+                    sha256 = "5507653dc84c6df03802241446486777b421737ea15cf16f5bc59db8b31244fe",
+                },
+                aarch64 = {
+                    url = "https://get.helm.sh/helm-v4.3.3-darwin-arm64.tar.gz",
+                    sha256 = "f9159afca8952e25e7fd4f9b74b07cb402b11a6c38c5366f930cfd2ef27f5462",
+                },
+            },
         },
         windows = {
             source = "https://get.helm.sh/helm-v${version}-windows-${arch_alias}.zip",
-            ["latest"] = { ref = "4.3.2" },
+            ["latest"] = { ref = "4.3.3" },
             ["4.3.2"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
                     x86_64 = "77c5c782aaef1abbfafe75b88412d2b6df8e4a36d14522273397f0d02c6ecc29",
                     aarch64 = "eedb67c7838fdc266b4f33650ccab88052e9e7ec476ea180d7f0728381a26b09",
+                },
+            },
+            ["4.3.3"] = {
+                x86_64 = {
+                    url = "https://get.helm.sh/helm-v4.3.3-windows-amd64.zip",
+                    sha256 = "ba71dfd72058f833fdbda342c8679afe934e5685b453c8adb5eea32ed56b8d18",
+                },
+                aarch64 = {
+                    url = "https://get.helm.sh/helm-v4.3.3-windows-arm64.zip",
+                    sha256 = "1ceedde39647d3ea2a06d1d2af3ef0e9133834400948339243c0032fb6b0a074",
                 },
             },
         },
