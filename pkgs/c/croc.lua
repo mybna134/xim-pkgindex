@@ -75,7 +75,7 @@ package = {
     xpm = {
         linux = {
             source = "https://github.com/schollz/croc/releases/download/v${version}/croc_v${version}_Linux-${arch_alias}.tar.gz",
-            ["latest"] = { ref = "11.6.6" },
+            ["latest"] = { ref = "11.6.7" },
             ["11.6.6"] = {
                 arch_alias = { x86_64 = "64bit", aarch64 = "ARM64" },
                 sha256 = {
@@ -83,10 +83,20 @@ package = {
                     aarch64 = "95bc9aa25c80a2394d5448311fb1af8adb28b86bccb9d9193989ce0af9a6bb4c",
                 },
             },
+            ["11.6.7"] = {
+                x86_64 = {
+                    url = "https://github.com/schollz/croc/releases/download/v11.6.7/croc_v11.6.7_Linux-64bit.tar.gz",
+                    sha256 = "575a7b4fe53e7b8f2143e30c0f4971b7eb4573af0f921bb5e2db1e703a3bc180",
+                },
+                aarch64 = {
+                    url = "https://github.com/schollz/croc/releases/download/v11.6.7/croc_v11.6.7_Linux-ARM64.tar.gz",
+                    sha256 = "5af04506c30f525eaf0979a5ab2c84ec5289531d2a95edcb2ae804f7be7eea0d",
+                },
+            },
         },
         macosx = {
             source = "https://github.com/schollz/croc/releases/download/v${version}/croc_v${version}_macOS-${arch_alias}.tar.gz",
-            ["latest"] = { ref = "11.6.6" },
+            ["latest"] = { ref = "11.6.7" },
             ["11.6.6"] = {
                 arch_alias = { x86_64 = "64bit", aarch64 = "ARM64" },
                 sha256 = {
@@ -94,15 +104,35 @@ package = {
                     aarch64 = "8740e6f35a2ecf886f8674951505f2d844ed431f70581ed0c1741d1221ac9f34",
                 },
             },
+            ["11.6.7"] = {
+                x86_64 = {
+                    url = "https://github.com/schollz/croc/releases/download/v11.6.7/croc_v11.6.7_macOS-64bit.tar.gz",
+                    sha256 = "47b0fd2ac4c7754e7a6ce4ebec545f7d8ed4be83ca7e45d717d1214fe99f8892",
+                },
+                aarch64 = {
+                    url = "https://github.com/schollz/croc/releases/download/v11.6.7/croc_v11.6.7_macOS-ARM64.tar.gz",
+                    sha256 = "3933971f25c70230cb0330ea398c4952b425314e825471c50b07591670541bc4",
+                },
+            },
         },
         windows = {
             source = "https://github.com/schollz/croc/releases/download/v${version}/croc_v${version}_Windows-${arch_alias}.zip",
-            ["latest"] = { ref = "11.6.6" },
+            ["latest"] = { ref = "11.6.7" },
             ["11.6.6"] = {
                 arch_alias = { x86_64 = "64bit", aarch64 = "ARM64" },
                 sha256 = {
                     x86_64 = "e84910ec971b81f34c9722dc20128d23f3b962cbdbe16437b5c289f757f88016",
                     aarch64 = "a88819bfe5fa9ec86a5e25925cc813894d5f6471467b30d2f3fc459d97f5767c",
+                },
+            },
+            ["11.6.7"] = {
+                x86_64 = {
+                    url = "https://github.com/schollz/croc/releases/download/v11.6.7/croc_v11.6.7_Windows-64bit.zip",
+                    sha256 = "44de6a9d107e0021238222f3cbf83696e83d627e951fb0bfe3ad615786e539e0",
+                },
+                aarch64 = {
+                    url = "https://github.com/schollz/croc/releases/download/v11.6.7/croc_v11.6.7_Windows-ARM64.zip",
+                    sha256 = "94f3149757173e1ae3b54ae56433d12504933d8f8c86d5109193e6a11c5d537e",
                 },
             },
         },
