@@ -52,7 +52,7 @@ package = {
     xpm = {
         linux = {
             source = "https://github.com/can1357/oh-my-pi/releases/download/v${version}/omp-linux-${arch_alias}",
-            ["latest"] = { ref = "19.2.0" },
+            ["latest"] = { ref = "19.4.8" },
             ["18.4.10"] = {
                 arch_alias = { x86_64 = "x64", aarch64 = "arm64" },
                 sha256 = {
@@ -115,20 +115,20 @@ package = {
                     sha256 = "b394bfbf7c0e0ba82e01913defb5fadf14a6ea5a71ee05348070ab5e40187144",
                 },
             },
-            ["19.2.0"] = {
+            ["19.4.8"] = {
                 x86_64 = {
-                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.2.0/omp-linux-x64",
-                    sha256 = "74cb641d3fcdc22fa3f2141dafa4e66c9fc581d7d2d71753e690160980472c31",
+                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.8/omp-linux-x64",
+                    sha256 = "b1e7f6ef160ff8db2795ea34086a4f147909baa7dc57752845edd3a5276b8631",
                 },
                 aarch64 = {
-                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.2.0/omp-linux-arm64",
-                    sha256 = "5e30bfb1d1dab1778d24c576ddb23c942db3159f536a805abb4cda661fd607fb",
+                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.8/omp-linux-arm64",
+                    sha256 = "d128c400158977a65a95f9de48f852ffd85e3d75ad96a3aa42c91acf4b3c0c7d",
                 },
             },
         },
         macosx = {
             source = "https://github.com/can1357/oh-my-pi/releases/download/v${version}/omp-darwin-${arch_alias}",
-            ["latest"] = { ref = "19.2.0" },
+            ["latest"] = { ref = "19.4.8" },
             ["18.4.10"] = {
                 arch_alias = { x86_64 = "x64", aarch64 = "arm64" },
                 sha256 = {
@@ -191,20 +191,20 @@ package = {
                     sha256 = "0adae2a341a1e6840b00c96ce0b1c9d2e0257b1ea6782e4302e17b717a6ffb0a",
                 },
             },
-            ["19.2.0"] = {
+            ["19.4.8"] = {
                 x86_64 = {
-                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.2.0/omp-darwin-x64",
-                    sha256 = "e56583001be5abf63c70783c48ae287c9c64469261adf4a544e3076b7878ba7f",
+                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.8/omp-darwin-x64",
+                    sha256 = "589c8da41ad2fbb28c943522e66ef6d4c0de5ae57fb9a3fe3e91fe38d85ba391",
                 },
                 aarch64 = {
-                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.2.0/omp-darwin-arm64",
-                    sha256 = "56cf390ea50791ba089878318d0107a959c6f05c3fb9ad7d422023282be3926f",
+                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.8/omp-darwin-arm64",
+                    sha256 = "706f3b77302adad31dae1ea86581927aa5e8e89aae45bff6a0306b824d14960f",
                 },
             },
         },
         windows = {
             source = "https://github.com/can1357/oh-my-pi/releases/download/v${version}/omp-windows-${arch_alias}.exe",
-            ["latest"] = { ref = "19.2.0" },
+            ["latest"] = { ref = "19.4.8" },
             ["18.4.10"] = {
                 arch_alias = { x86_64 = "x64", aarch64 = "arm64" },
                 sha256 = {
@@ -267,14 +267,14 @@ package = {
                     sha256 = "4cb8c1ca84baab5a3f66febc54c979c184802e9efa75a99627e3bec446535be9",
                 },
             },
-            ["19.2.0"] = {
+            ["19.4.8"] = {
                 x86_64 = {
-                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.2.0/omp-windows-x64.exe",
-                    sha256 = "3cbb698ef9180cbaf4c861bd0c7523b1364262839df0538a3e39321cfaf52e98",
+                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.8/omp-windows-x64.exe",
+                    sha256 = "fee4d51814abe5202e044805afa394a76aa06d031936a75c0fe07973e10778a7",
                 },
                 aarch64 = {
-                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.2.0/omp-windows-arm64.exe",
-                    sha256 = "05a41e00a420bc495386eb980cc30cf8b341b493025a76a187b447b1da5300e9",
+                    url = "https://github.com/can1357/oh-my-pi/releases/download/v19.4.8/omp-windows-arm64.exe",
+                    sha256 = "0448b05747612ffc8fb03476bdfdbf0f58d03e63ab1d3471121d15afe663e057",
                 },
             },
         },
