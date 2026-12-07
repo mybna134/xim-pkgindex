@@ -39,7 +39,7 @@ package = {
     xpm = {
         linux = {
 
-            ["latest"] = { ref = "2.105.0" },
+            ["latest"] = { ref = "2.106.0" },
             ["2.92.0"] = {
                 url = "https://github.com/cli/cli/releases/download/v2.92.0/gh_2.92.0_linux_amd64.tar.gz",
                 sha256 = "b57848131bdf0c229cd35e1f2a51aa718199858b2e728410b37e89a428943ec4",
@@ -53,14 +53,14 @@ package = {
                 sha256 = nil,
             },
             -- ["2.86.0"] = "XLINGS_RES",
-            ["2.105.0"] = {
-                url = "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_linux_amd64.tar.gz",
-                sha256 = "79e7ab5db738c48777b696e374f8b428f0647debfb424f44d2f426370407fe2f",
+            ["2.106.0"] = {
+                url = "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_linux_amd64.tar.gz",
+                sha256 = "a476449fa9625413c54a3734eded62e9e480e49f421ff08e7f3b3879c059a033",
             },
         },
         macosx = {
 
-            ["latest"] = { ref = "2.105.0" },
+            ["latest"] = { ref = "2.106.0" },
             ["2.92.0"] = {
                 url = "https://github.com/cli/cli/releases/download/v2.92.0/gh_2.92.0_macOS_amd64.zip",
                 sha256 = "ae9bb327ab0d91071bdada79f8f14034a2a0f19b0e001835a782eafa519d2af0",
@@ -74,14 +74,14 @@ package = {
                 sha256 = nil,
             },
             -- ["2.86.0"] = "XLINGS_RES",
-            ["2.105.0"] = {
-                url = "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_macOS_amd64.zip",
-                sha256 = "23602cbccbbdc6285a8520745b714cb927ce2ca621779373c2a20cd8e33fda66",
+            ["2.106.0"] = {
+                url = "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_macOS_amd64.zip",
+                sha256 = "f43a04a5ffe0717e2e39d7591cbc50db24c6c38d09d0ea4998be27cd197758e3",
             },
         },
         windows = {
 
-            ["latest"] = { ref = "2.105.0" },
+            ["latest"] = { ref = "2.106.0" },
             ["2.92.0"] = {
                 url = "https://github.com/cli/cli/releases/download/v2.92.0/gh_2.92.0_windows_amd64.zip",
                 sha256 = "b6a8df3c8c6b9c80f290906387673bc4d272840f3789c5650e0e4e6e75522785",
@@ -95,9 +95,9 @@ package = {
                 sha256 = nil,
             },
             -- ["2.86.0"] = "XLINGS_RES",
-            ["2.105.0"] = {
-                url = "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_windows_amd64.zip",
-                sha256 = "8813a72c899900afaa10e3fec8fbc64b908c89dbfe837e95ed2fa500fc140627",
+            ["2.106.0"] = {
+                url = "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_windows_amd64.zip",
+                sha256 = "d406f442ca0baa3d3e9c695e9cded1aa48e67dad3294b8947e5ab84f980b4844",
             },
         },
     },
