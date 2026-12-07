@@ -58,7 +58,7 @@ package = {
     -- no checksums file; hashes are pinned per arch, fail-closed).
     xpm = {
         linux = {
-            ["latest"] = { ref = "3.4.0" },
+            ["latest"] = { ref = "3.6.1" },
             ["3.4.0"] = {
                 aarch64 = {
                     url = "https://github.com/anomalyco/hex/releases/download/v3.4.0/hex-3.4.0-linux-arm64",
@@ -69,18 +69,34 @@ package = {
                     sha256 = "7f8132a2202338c1b52c36113d23d7403cf91f220bcdbd9eec82bc726f5f8029",
                 },
             },
+            ["3.6.1"] = {
+                aarch64 = {
+                    url = "https://github.com/anomalyco/hex/releases/download/v3.6.1/hex-3.6.1-linux-arm64",
+                    sha256 = "b45da3ffec8e9e303627efec02133bc1a3da5f83a00dd6176f19a16f78a97fb2",
+                },
+                x86_64 = {
+                    url = "https://github.com/anomalyco/hex/releases/download/v3.6.1/hex-3.6.1-linux-x64",
+                    sha256 = "e0bd0e0806a1d644ac412c62795f12af441688d219904131957c23d5996ad41b",
+                },
+            },
         },
         macosx = {
-            ["latest"] = { ref = "3.4.0" },
+            ["latest"] = { ref = "3.6.1" },
             ["3.4.0"] = {
                 aarch64 = {
                     url = "https://github.com/anomalyco/hex/releases/download/v3.4.0/hex-3.4.0-macos-arm64.zip",
                     sha256 = "1ab0242dc3bb011c88568903cbf1e9d30310867a46f5168309853d6f8b4ca650",
                 },
             },
+            ["3.6.1"] = {
+                aarch64 = {
+                    url = "https://github.com/anomalyco/hex/releases/download/v3.6.1/hex-3.6.1-macos-arm64.zip",
+                    sha256 = "adc9d77c584cfe8bd7e5898b991640a1051160d0559d6d3cb776ef55b0dd4331",
+                },
+            },
         },
         windows = {
-            ["latest"] = { ref = "3.4.0" },
+            ["latest"] = { ref = "3.6.1" },
             ["3.4.0"] = {
                 aarch64 = {
                     url = "https://github.com/anomalyco/hex/releases/download/v3.4.0/hex-3.4.0-windows-arm64.exe",
@@ -89,6 +105,16 @@ package = {
                 x86_64 = {
                     url = "https://github.com/anomalyco/hex/releases/download/v3.4.0/hex-3.4.0-windows-x64.exe",
                     sha256 = "90bf9543dee8c3c799de95cbb4ccd1c05bcb29863c7212c1bd641979e287af9e",
+                },
+            },
+            ["3.6.1"] = {
+                aarch64 = {
+                    url = "https://github.com/anomalyco/hex/releases/download/v3.6.1/hex-3.6.1-windows-arm64.exe",
+                    sha256 = "0c97ef1da6e95a5a2157c6b8ae20099a099d52786019c6a23c2af6dda613cda5",
+                },
+                x86_64 = {
+                    url = "https://github.com/anomalyco/hex/releases/download/v3.6.1/hex-3.6.1-windows-x64.exe",
+                    sha256 = "f90e4092f45333ec9f06a1a4589a6428073167a44ad38ec9bee94555207a4238",
                 },
             },
         },
