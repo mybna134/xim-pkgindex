@@ -64,7 +64,7 @@ package = {
     xpm = {
         linux = {
             source = "https://github.com/helmfile/helmfile/releases/download/v${version}/helmfile_${version}_linux_${arch_alias}.tar.gz",
-            ["latest"] = { ref = "1.8.5" },
+            ["latest"] = { ref = "1.8.7" },
             ["1.8.5"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -72,10 +72,20 @@ package = {
                     aarch64 = "023b28a0630b60b392407f107b336502d11fec7e901dc631cfff7d2cc86a80c2",
                 },
             },
+            ["1.8.7"] = {
+                x86_64 = {
+                    url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_linux_amd64.tar.gz",
+                    sha256 = "33ce9d7507fb631a59361fb78878e48050932326f26b8a1e3946d774b6623bc2",
+                },
+                aarch64 = {
+                    url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_linux_arm64.tar.gz",
+                    sha256 = "fe86044ea1499d1b2b4650ec73f8929371db162897c04b37263b3000e645bdd9",
+                },
+            },
         },
         macosx = {
             source = "https://github.com/helmfile/helmfile/releases/download/v${version}/helmfile_${version}_darwin_${arch_alias}.tar.gz",
-            ["latest"] = { ref = "1.8.5" },
+            ["latest"] = { ref = "1.8.7" },
             ["1.8.5"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -83,15 +93,35 @@ package = {
                     aarch64 = "aa8c5e0c0ebb331e5a3eacbe3ee4bacd45f8a0c6ef361a79dea23b7bf4c4a76f",
                 },
             },
+            ["1.8.7"] = {
+                x86_64 = {
+                    url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_darwin_amd64.tar.gz",
+                    sha256 = "11a5be75c8be7dc0d36e41a6b4f6bd2aa97ff899459f9b74888284abf689cd97",
+                },
+                aarch64 = {
+                    url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_darwin_arm64.tar.gz",
+                    sha256 = "221b3a8b169514e75510f378d1658571dec4f1e3742baadbb8e3661f8f19399e",
+                },
+            },
         },
         windows = {
             source = "https://github.com/helmfile/helmfile/releases/download/v${version}/helmfile_${version}_windows_${arch_alias}.tar.gz",
-            ["latest"] = { ref = "1.8.5" },
+            ["latest"] = { ref = "1.8.7" },
             ["1.8.5"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
                     x86_64 = "37b7014bbcd2abc5bd8508b39812f7125d3bd0f70717fe578ae99cee7cc36b4e",
                     aarch64 = "9c747e2fb723f40714bfe82afdb4a7b897521e89b5776d3000fb2c97446e09b3",
+                },
+            },
+            ["1.8.7"] = {
+                x86_64 = {
+                    url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_windows_amd64.tar.gz",
+                    sha256 = "d828af1d5ab46a34a2d7712837584d1032e53022fdda8acd99a86b43761a2f0a",
+                },
+                aarch64 = {
+                    url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_windows_arm64.tar.gz",
+                    sha256 = "41c77cf20bf32e077cfcd89de23d928be77965a196154238c60985d77c1a70e6",
                 },
             },
         },
