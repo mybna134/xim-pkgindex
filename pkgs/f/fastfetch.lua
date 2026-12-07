@@ -58,7 +58,7 @@ package = {
                 runtime = { "xim:glibc@>=2.39" },
             },
             source = "https://github.com/fastfetch-cli/fastfetch/releases/download/${version}/fastfetch-linux-${arch_alias}.tar.gz",
-            ["latest"] = { ref = "2.71.0" },
+            ["latest"] = { ref = "2.72.0" },
             ["2.71.0"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "aarch64" },
                 sha256 = {
@@ -66,23 +66,49 @@ package = {
                     aarch64 = "458248f2b3abab9c5e0a5b9df12cdcd1a966b355ddd5f3244a5eb47d17d33412",
                 },
             },
+            ["2.72.0"] = {
+                x86_64 = {
+                    url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-amd64.tar.gz",
+                    sha256 = "bb18afe171c65e12fed88ee0f5e5b26031412d6b9c21d6d65d6ebee15ef8e083",
+                },
+                aarch64 = {
+                    url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-linux-aarch64.tar.gz",
+                    sha256 = "18302635aea6e4cd91a6d82cda4da8f740c54daea37699a275dce5ccff952dd4",
+                },
+            },
         },
         macosx = {
             source = "https://github.com/fastfetch-cli/fastfetch/releases/download/${version}/fastfetch-macos-universal.tar.gz",
-            ["latest"] = { ref = "2.71.0" },
+            ["latest"] = { ref = "2.72.0" },
             ["2.71.0"] = {
                 sha256 = {
                     x86_64 = "6e503980ac268b072259f00e5c439eb90a420535f3593704c096b5b3bea64199",
                     aarch64 = "6e503980ac268b072259f00e5c439eb90a420535f3593704c096b5b3bea64199",
                 },
             },
+            ["2.72.0"] = {
+                x86_64 = {
+                    url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-macos-universal.tar.gz",
+                    sha256 = "6da1b4fc3bc6276f962cd2d10ff237e1ddc2d356a5da8908db8208e330faa415",
+                },
+                aarch64 = {
+                    url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-macos-universal.tar.gz",
+                    sha256 = "6da1b4fc3bc6276f962cd2d10ff237e1ddc2d356a5da8908db8208e330faa415",
+                },
+            },
         },
         windows = {
             source = "https://github.com/fastfetch-cli/fastfetch/releases/download/${version}/fastfetch-windows-amd64.zip",
-            ["latest"] = { ref = "2.71.0" },
+            ["latest"] = { ref = "2.72.0" },
             ["2.71.0"] = {
                 sha256 = {
                     x86_64 = "58eeee82c52120e981891826be1c5810788bc0083b13d870684bbc85b03628e9",
+                },
+            },
+            ["2.72.0"] = {
+                x86_64 = {
+                    url = "https://github.com/fastfetch-cli/fastfetch/releases/download/2.72.0/fastfetch-windows-amd64.zip",
+                    sha256 = "97f71d460f514acb8405aa861e7a957b8378d79f91ce17adfb1193e32a6b4038",
                 },
             },
         },
