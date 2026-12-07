@@ -69,7 +69,7 @@ package = {
     xpm = {
         linux = {
             source = "https://github.com/goreleaser/goreleaser/releases/download/v${version}/goreleaser_Linux_${arch_alias}.tar.gz",
-            ["latest"] = { ref = "2.20.3" },
+            ["latest"] = { ref = "2.20.5" },
             ["2.20.3"] = {
                 arch_alias = { x86_64 = "x86_64", aarch64 = "arm64" },
                 sha256 = {
@@ -77,10 +77,20 @@ package = {
                     aarch64 = "cfce0afc7bcc14447df211cc10c0012cfc395646070bcf23e840b16cbce6d204",
                 },
             },
+            ["2.20.5"] = {
+                x86_64 = {
+                    url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.5/goreleaser_Linux_x86_64.tar.gz",
+                    sha256 = "ec0820f23721d75a7ab89286ef21d5bcc4693c499c8a4e2872de34bc7289fa7f",
+                },
+                aarch64 = {
+                    url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.5/goreleaser_Linux_arm64.tar.gz",
+                    sha256 = "c2abfb9d843cf9883274678ad169633c3c27889c531d72c814241b1032026eb3",
+                },
+            },
         },
         macosx = {
             source = "https://github.com/goreleaser/goreleaser/releases/download/v${version}/goreleaser_Darwin_${arch_alias}.tar.gz",
-            ["latest"] = { ref = "2.20.3" },
+            ["latest"] = { ref = "2.20.5" },
             ["2.20.3"] = {
                 arch_alias = { x86_64 = "x86_64", aarch64 = "arm64" },
                 sha256 = {
@@ -88,15 +98,35 @@ package = {
                     aarch64 = "c1423474ab35ab6d7669d87d403dc9ddebf6013a11d3de7309ba840765a19af1",
                 },
             },
+            ["2.20.5"] = {
+                x86_64 = {
+                    url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.5/goreleaser_Darwin_x86_64.tar.gz",
+                    sha256 = "d2d2e8431681a97f9ea4fa6d260c090f24e3ffb7b332ab06460b49ee69cf9dd0",
+                },
+                aarch64 = {
+                    url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.5/goreleaser_Darwin_arm64.tar.gz",
+                    sha256 = "9e7f980b6d09e98d257570f2404232c4dfbec734d3812eabff6bf0d99277a3cf",
+                },
+            },
         },
         windows = {
             source = "https://github.com/goreleaser/goreleaser/releases/download/v${version}/goreleaser_Windows_${arch_alias}.zip",
-            ["latest"] = { ref = "2.20.3" },
+            ["latest"] = { ref = "2.20.5" },
             ["2.20.3"] = {
                 arch_alias = { x86_64 = "x86_64", aarch64 = "arm64" },
                 sha256 = {
                     x86_64 = "ef69177888fd7f4048a101f3cca8cc62a56b05b246201798fca5214304ba693d",
                     aarch64 = "77d4be0acc0ece90eb7a067c5b317824c2b99ad7f4636915af2b73f767230219",
+                },
+            },
+            ["2.20.5"] = {
+                x86_64 = {
+                    url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.5/goreleaser_Windows_x86_64.zip",
+                    sha256 = "0fc5d2d9b4d4fb28c624a6f3b046b56c452506338ba2db5f616ce839994c9fb8",
+                },
+                aarch64 = {
+                    url = "https://github.com/goreleaser/goreleaser/releases/download/v2.20.5/goreleaser_Windows_arm64.zip",
+                    sha256 = "1eb6085e219f7fdc48d92e887f6c28d84eb12bd72371f804aead89f49378bdc0",
                 },
             },
         },
