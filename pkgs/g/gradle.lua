@@ -79,7 +79,7 @@ package = {
     xpm = {
         linux = {
             deps = { runtime = { "xim:jdk-temurin@25.0.4+7" } },
-            ["latest"] = { ref = "9.9.2" },
+            ["latest"] = { ref = "9.9.3" },
             ["9.7.1"] = {
                 url = {
                     GLOBAL = "https://services.gradle.org/distributions/gradle-9.7.1-bin.zip",
@@ -94,17 +94,17 @@ package = {
                 },
                 sha256 = "21bd5da2de49b642904077f38c0efdc7778e92b3ed0889392dca61b97e389607",
             },
-            ["9.9.2"] = {
+            ["9.9.3"] = {
                 url = {
-                    GLOBAL = "https://services.gradle.org/distributions/gradle-9.9.2-bin.zip",
-                    CN = "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.2-bin.zip",
+                    GLOBAL = "https://services.gradle.org/distributions/gradle-9.9.3-bin.zip",
+                    CN = "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.3-bin.zip",
                 },
-                sha256 = "971fcd7150ca4ba04852c0b2ca0d2d0ab9468e14b03473eab19528809914c76b",
+                sha256 = "4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b",
             },
         },
         macosx = {
             deps = { runtime = { "xim:jdk-temurin@25.0.4+7" } },
-            ["latest"] = { ref = "9.9.2" },
+            ["latest"] = { ref = "9.9.3" },
             ["9.7.1"] = {
                 url = {
                     GLOBAL = "https://services.gradle.org/distributions/gradle-9.7.1-bin.zip",
@@ -119,17 +119,17 @@ package = {
                 },
                 sha256 = "21bd5da2de49b642904077f38c0efdc7778e92b3ed0889392dca61b97e389607",
             },
-            ["9.9.2"] = {
+            ["9.9.3"] = {
                 url = {
-                    GLOBAL = "https://services.gradle.org/distributions/gradle-9.9.2-bin.zip",
-                    CN = "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.2-bin.zip",
+                    GLOBAL = "https://services.gradle.org/distributions/gradle-9.9.3-bin.zip",
+                    CN = "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.3-bin.zip",
                 },
-                sha256 = "971fcd7150ca4ba04852c0b2ca0d2d0ab9468e14b03473eab19528809914c76b",
+                sha256 = "4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b",
             },
         },
         windows = {
             deps = { runtime = { "xim:jdk-temurin@25.0.4+7" } },
-            ["latest"] = { ref = "9.9.2" },
+            ["latest"] = { ref = "9.9.3" },
             ["9.7.1"] = {
                 url = {
                     GLOBAL = "https://services.gradle.org/distributions/gradle-9.7.1-bin.zip",
@@ -144,12 +144,12 @@ package = {
                 },
                 sha256 = "21bd5da2de49b642904077f38c0efdc7778e92b3ed0889392dca61b97e389607",
             },
-            ["9.9.2"] = {
+            ["9.9.3"] = {
                 url = {
-                    GLOBAL = "https://services.gradle.org/distributions/gradle-9.9.2-bin.zip",
-                    CN = "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.2-bin.zip",
+                    GLOBAL = "https://services.gradle.org/distributions/gradle-9.9.3-bin.zip",
+                    CN = "https://mirrors.cloud.tencent.com/gradle/gradle-9.9.3-bin.zip",
                 },
-                sha256 = "971fcd7150ca4ba04852c0b2ca0d2d0ab9468e14b03473eab19528809914c76b",
+                sha256 = "4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b",
             },
         },
     },
