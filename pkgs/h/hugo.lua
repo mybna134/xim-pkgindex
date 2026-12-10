@@ -61,7 +61,7 @@ package = {
     xpm = {
         linux = {
             source = "https://github.com/gohugoio/hugo/releases/download/v${version}/hugo_${version}_linux-${arch_alias}.tar.gz",
-            ["latest"] = { ref = "0.170.1" },
+            ["latest"] = { ref = "0.171.1" },
             ["0.170.1"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -69,25 +69,55 @@ package = {
                     aarch64 = "6f57f13bc47c000c0d36c7f5a446d6c06f7956d8e102cc2a13735e0c0225b2d2",
                 },
             },
+            ["0.171.1"] = {
+                x86_64 = {
+                    url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_linux-amd64.tar.gz",
+                    sha256 = "fafdf1a78bb49fcf477407e11cb5a4e746cb819aeb870e80253b9e3a6be3537f",
+                },
+                aarch64 = {
+                    url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_linux-arm64.tar.gz",
+                    sha256 = "332a02cf1fb8c15717befab8d80b03d47041820c208f614c6c40e3c424067f6f",
+                },
+            },
         },
         macosx = {
             source = "https://github.com/gohugoio/hugo/releases/download/v${version}/hugo_${version}_darwin-universal.pkg",
-            ["latest"] = { ref = "0.170.1" },
+            ["latest"] = { ref = "0.171.1" },
             ["0.170.1"] = {
                 sha256 = {
                     x86_64 = "f7672f5e47f13c488ecd9ae96450ed9d2044629d60fe23570312e896c1918d73",
                     aarch64 = "f7672f5e47f13c488ecd9ae96450ed9d2044629d60fe23570312e896c1918d73",
                 },
             },
+            ["0.171.1"] = {
+                x86_64 = {
+                    url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_darwin-universal.pkg",
+                    sha256 = "b73248d5343272af5ba9b7b31910afcb5cee34352ef05a6e3b0a89217abdb6b6",
+                },
+                aarch64 = {
+                    url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_darwin-universal.pkg",
+                    sha256 = "b73248d5343272af5ba9b7b31910afcb5cee34352ef05a6e3b0a89217abdb6b6",
+                },
+            },
         },
         windows = {
             source = "https://github.com/gohugoio/hugo/releases/download/v${version}/hugo_${version}_windows-${arch_alias}.zip",
-            ["latest"] = { ref = "0.170.1" },
+            ["latest"] = { ref = "0.171.1" },
             ["0.170.1"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
                     x86_64 = "e4a8bec642b5d18f451452fafb318bbb6b7f09e5208f3dca76a204c888c9e072",
                     aarch64 = "5d19b657ec60144f75cd326d9e82a0e55fcd72e8e4ed178562ddd5856b6e1757",
+                },
+            },
+            ["0.171.1"] = {
+                x86_64 = {
+                    url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_windows-amd64.zip",
+                    sha256 = "5e53229dd0ef03b555647e2694d3e35b8c5abf494d5438f6fe031820201f58ae",
+                },
+                aarch64 = {
+                    url = "https://github.com/gohugoio/hugo/releases/download/v0.171.1/hugo_0.171.1_windows-arm64.zip",
+                    sha256 = "473a9565b8ae71eb0987395e52fc01b4ac475fc240fda8237e31875427d4c33f",
                 },
             },
         },
