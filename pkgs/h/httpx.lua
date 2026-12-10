@@ -70,7 +70,7 @@ package = {
     xpm = {
         linux = {
             source = "https://github.com/projectdiscovery/httpx/releases/download/v${version}/httpx_${version}_linux_${arch_alias}.zip",
-            ["latest"] = { ref = "1.12.0" },
+            ["latest"] = { ref = "1.13.1" },
             ["1.12.0"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -78,10 +78,20 @@ package = {
                     aarch64 = "fd7b123c1dfbc3d69f19f524e4eebcd6ec06b9a6cbd56813c76f11645197331e",
                 },
             },
+            ["1.13.1"] = {
+                x86_64 = {
+                    url = "https://github.com/projectdiscovery/httpx/releases/download/v1.13.1/httpx_1.13.1_linux_amd64.zip",
+                    sha256 = "04c90929d8b20afec1ba859036beb86277cefa91e48adeff770137c9b37a9866",
+                },
+                aarch64 = {
+                    url = "https://github.com/projectdiscovery/httpx/releases/download/v1.13.1/httpx_1.13.1_linux_arm64.zip",
+                    sha256 = "b31b6dab655705187cd739423125726f569286dbe11f320483e3352fa1a54e91",
+                },
+            },
         },
         macosx = {
             source = "https://github.com/projectdiscovery/httpx/releases/download/v${version}/httpx_${version}_macOS_${arch_alias}.zip",
-            ["latest"] = { ref = "1.12.0" },
+            ["latest"] = { ref = "1.13.1" },
             ["1.12.0"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -89,14 +99,30 @@ package = {
                     aarch64 = "21d60328b383dba8a9fe249ac76b12edda4ec2e52a9cb21876c0a79123675569",
                 },
             },
+            ["1.13.1"] = {
+                x86_64 = {
+                    url = "https://github.com/projectdiscovery/httpx/releases/download/v1.13.1/httpx_1.13.1_macOS_amd64.zip",
+                    sha256 = "bbd19f58af9a77f285a4792a2d45d5931f572616f912b6b213820549f989f337",
+                },
+                aarch64 = {
+                    url = "https://github.com/projectdiscovery/httpx/releases/download/v1.13.1/httpx_1.13.1_macOS_arm64.zip",
+                    sha256 = "9c4a98da3f6120cd0ad5f996df7830fd3b57378a03c22b718598976b0c88906f",
+                },
+            },
         },
         windows = {
             source = "https://github.com/projectdiscovery/httpx/releases/download/v${version}/httpx_${version}_windows_${arch_alias}.zip",
-            ["latest"] = { ref = "1.12.0" },
+            ["latest"] = { ref = "1.13.1" },
             ["1.12.0"] = {
                 arch_alias = { x86_64 = "amd64" },
                 sha256 = {
                     x86_64 = "14d8ccaa2d95ce9365162682f1a2ba3f14d2000bb4bfb0924af65ec5163ae021",
+                },
+            },
+            ["1.13.1"] = {
+                x86_64 = {
+                    url = "https://github.com/projectdiscovery/httpx/releases/download/v1.13.1/httpx_1.13.1_windows_amd64.zip",
+                    sha256 = "fcc86df0f8d72e98c9e14f2c43f8022f947edf08e90885124b1af04add69605e",
                 },
             },
         },
