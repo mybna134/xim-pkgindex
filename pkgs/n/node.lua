@@ -8,6 +8,14 @@
 -- Every version listed in `xpm` must appear here (windows-only keys are absent
 -- for versions no windows section lists; 18.20.8 has no win-arm64 build at all).
 local _sha256 = {
+    ["26.13.1"] = {
+        linux_x64     = "5c063e46bab0fbc1c17cc445d7ff129cbdcd0471be6ed83b6ab864f8143bc864",
+        linux_arm64   = "89e1853138db51e8b82d3e98ba9c0d3f2956a28e5e55ea1b7e12d25aae92d5dd",
+        darwin_x64    = "82bb96078a24ca50b9c9a38f2379e6be6d87171fcd400fc14c8934b3bce96e2f",
+        darwin_arm64  = "aec2514ea1ceb2ba52455e9ec65986f6749a06dd759e5db2a72e6889668c9735",
+        win_x64       = "e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f1f7",
+        win_arm64     = "181ebe431b90787113a9e4fc80d38ce86d37888a353a0386de44d2872e48cb97",
+    },
     ["26.13.0"] = {
         linux_x64     = "d28a96af6c38596f6d9d97c0ee531c13d238d757742387d1928de822d959e997",
         linux_arm64   = "406fe3fbde1c054adff8b297c16fdb5af6659db327c1ac8acd46b56ef1af9a92",
@@ -260,7 +268,7 @@ package = {
         -- line node itself recommends for production. 26.x entered LTS in
         -- Oct 2026, so it is now the default.
         windows = {
-            ["latest"] = { ref = "26.13.1" },
+            ["latest"] = { ref = "26.14.0" },
             ["26.13.0"] = {
                 x86_64 = {
                     url = {
@@ -306,6 +314,22 @@ package = {
                     sha256 = "181ebe431b90787113a9e4fc80d38ce86d37888a353a0386de44d2872e48cb97",
                 },
             },
+            ["26.14.0"] = {
+                x86_64 = {
+                    url = {
+                        CN = "https://cdn.npmmirror.com/binaries/node/v26.14.0/node-v26.14.0-win-x64.zip",
+                        GLOBAL = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip",
+                    },
+                    sha256 = "3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c",
+                },
+                aarch64 = {
+                    url = {
+                        CN = "https://cdn.npmmirror.com/binaries/node/v26.14.0/node-v26.14.0-win-arm64.zip",
+                        GLOBAL = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-arm64.zip",
+                    },
+                    sha256 = "0ac064b041fe012ca8f95ee97f021f1d9538bb01b891d069a26a1874d1a17c20",
+                },
+            },
         },
         linux = {
             -- Runtime deps. The upstream node prebuilt is dynamically linked
@@ -322,7 +346,7 @@ package = {
             deps = {
                 runtime = { "xim:glibc@>=2.39", "xim:gcc-runtime@15.1.0" },
             },
-            ["latest"] = { ref = "26.13.1" },
+            ["latest"] = { ref = "26.14.0" },
             ["26.13.0"] = {
                 x86_64 = {
                     url = {
@@ -371,9 +395,25 @@ package = {
                     sha256 = "89e1853138db51e8b82d3e98ba9c0d3f2956a28e5e55ea1b7e12d25aae92d5dd",
                 },
             },
+            ["26.14.0"] = {
+                x86_64 = {
+                    url = {
+                        CN = "https://cdn.npmmirror.com/binaries/node/v26.14.0/node-v26.14.0-linux-x64.tar.xz",
+                        GLOBAL = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.xz",
+                    },
+                    sha256 = "9d71dc178e15eb59247e7acfc863b1ad501d0c8feffbec81ff775d43cfb0e8f1",
+                },
+                aarch64 = {
+                    url = {
+                        CN = "https://cdn.npmmirror.com/binaries/node/v26.14.0/node-v26.14.0-linux-arm64.tar.xz",
+                        GLOBAL = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.xz",
+                    },
+                    sha256 = "99064162db575e6a4cf77a6c34ea278b41d535808078766ec6ebd833915e872b",
+                },
+            },
         },
         macosx = {
-            ["latest"] = { ref = "26.13.1" },
+            ["latest"] = { ref = "26.14.0" },
             ["26.13.0"] = {
                 x86_64 = {
                     url = {
@@ -419,6 +459,22 @@ package = {
                         CN = "https://cdn.npmmirror.com/binaries/node/v26.13.1/node-v26.13.1-darwin-arm64.tar.gz",
                     },
                     sha256 = "aec2514ea1ceb2ba52455e9ec65986f6749a06dd759e5db2a72e6889668c9735",
+                },
+            },
+            ["26.14.0"] = {
+                x86_64 = {
+                    url = {
+                        CN = "https://cdn.npmmirror.com/binaries/node/v26.14.0/node-v26.14.0-darwin-x64.tar.gz",
+                        GLOBAL = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-x64.tar.gz",
+                    },
+                    sha256 = "beb83702da2b17cef03a9b714ece776ccdc4cc424c21d6403e4f5d12d9a74ce8",
+                },
+                aarch64 = {
+                    url = {
+                        CN = "https://cdn.npmmirror.com/binaries/node/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz",
+                        GLOBAL = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-arm64.tar.gz",
+                    },
+                    sha256 = "1c65aaa7d4f1a86e3448f09c536ea45f6e23e2ef472390eee080e9a8deb9a1fe",
                 },
             },
         },
