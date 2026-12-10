@@ -54,7 +54,7 @@ package = {
 
     xpm = {
         linux = {
-            ["latest"] = { ref = "1.37.2" },
+            ["latest"] = { ref = "1.37.3" },
             ["1.37.2"] = {
                 x86_64 = {
                     url = "https://dl.k8s.io/release/v1.37.2/bin/linux/amd64/kubectl",
@@ -65,9 +65,19 @@ package = {
                     sha256 = "fcc16f63186659d9722014b7e02d5fdd2d4e669cb8c0ab66365d7d3b8ba03509",
                 },
             },
+            ["1.37.3"] = {
+                x86_64 = {
+                    url = "https://dl.k8s.io/release/v1.37.3/bin/linux/amd64/kubectl",
+                    sha256 = "9a1b55af2795b25dd288dbef62387db9b5530087ab918d28c6ad067f2e3cb07c",
+                },
+                aarch64 = {
+                    url = "https://dl.k8s.io/release/v1.37.3/bin/linux/arm64/kubectl",
+                    sha256 = "da160b41491cc5c5e575d78bb665810fb900f70fad666d834094b24ec56d304f",
+                },
+            },
         },
         macosx = {
-            ["latest"] = { ref = "1.37.2" },
+            ["latest"] = { ref = "1.37.3" },
             ["1.37.2"] = {
                 x86_64 = {
                     url = "https://dl.k8s.io/release/v1.37.2/bin/darwin/amd64/kubectl",
@@ -78,9 +88,19 @@ package = {
                     sha256 = "55701af0d51815ee335f240e48acf0959c3c23017ed3fa816e880c4a92bae581",
                 },
             },
+            ["1.37.3"] = {
+                x86_64 = {
+                    url = "https://dl.k8s.io/release/v1.37.3/bin/darwin/amd64/kubectl",
+                    sha256 = "82db1bc2b466e9f46ed36d609d8c10523a425664e6e648a666df252b9502fe9e",
+                },
+                aarch64 = {
+                    url = "https://dl.k8s.io/release/v1.37.3/bin/darwin/arm64/kubectl",
+                    sha256 = "7ac1234e7731e902e5ab2153e2ed29bbe7abddd7b0be5ffd94afb7df47da8f27",
+                },
+            },
         },
         windows = {
-            ["latest"] = { ref = "1.37.2" },
+            ["latest"] = { ref = "1.37.3" },
             ["1.37.2"] = {
                 x86_64 = {
                     url = "https://dl.k8s.io/release/v1.37.2/bin/windows/amd64/kubectl.exe",
@@ -89,6 +109,16 @@ package = {
                 aarch64 = {
                     url = "https://dl.k8s.io/release/v1.37.2/bin/windows/arm64/kubectl.exe",
                     sha256 = "0f5965e47e4d864cf3409d8a744560b335a7c8244d0cab25e5bbba38738ef9ae",
+                },
+            },
+            ["1.37.3"] = {
+                x86_64 = {
+                    url = "https://dl.k8s.io/release/v1.37.3/bin/windows/amd64/kubectl.exe",
+                    sha256 = "98ee2ce86421b2e2ff24b4d3c081883487694371b8ca2e40e125f413677a5337",
+                },
+                aarch64 = {
+                    url = "https://dl.k8s.io/release/v1.37.3/bin/windows/arm64/kubectl.exe",
+                    sha256 = "bf55dc93d14e9a49a57224e78088b6bb387564ff94c69090ac0ed22120f7f1f3",
                 },
             },
         },
