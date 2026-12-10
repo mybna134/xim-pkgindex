@@ -65,7 +65,7 @@ package = {
     xpm = {
         linux = {
             source = "https://github.com/k0sproject/k0sctl/releases/download/v${version}/k0sctl-linux-${arch_alias}",
-            ["latest"] = { ref = "0.33.1" },
+            ["latest"] = { ref = "0.34.0" },
             ["0.33.1"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -73,10 +73,20 @@ package = {
                     aarch64 = "3632072361f3e83dde9b34f83eea49673d3bfe84763cf361edc3aec7209231a6",
                 },
             },
+            ["0.34.0"] = {
+                x86_64 = {
+                    url = "https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-linux-amd64",
+                    sha256 = "49439684e52a601924136ae8aa4aff81330c1976de8fe21d8a9a687fd68058ba",
+                },
+                aarch64 = {
+                    url = "https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-linux-arm64",
+                    sha256 = "485b977ac406e040a5db4e314d142a3a5db382a8af5085fe4d39404f7ab9c585",
+                },
+            },
         },
         macosx = {
             source = "https://github.com/k0sproject/k0sctl/releases/download/v${version}/k0sctl-darwin-${arch_alias}",
-            ["latest"] = { ref = "0.33.1" },
+            ["latest"] = { ref = "0.34.0" },
             ["0.33.1"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -84,15 +94,31 @@ package = {
                     aarch64 = "d5e9d8663c84e3e34fc3f3b032d7f97e372cda0ecd31b363f937b0bbed18f473",
                 },
             },
+            ["0.34.0"] = {
+                x86_64 = {
+                    url = "https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-darwin-amd64",
+                    sha256 = "2b629ac9a86093025aabb1c6a88c37e9c699f434fa06e1eacfd3a05b0c84773a",
+                },
+                aarch64 = {
+                    url = "https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-darwin-arm64",
+                    sha256 = "e4d4b60b3ddcdccedf318244065c5c1ad5c935e5c4a1b0016e4ac720b0418f41",
+                },
+            },
         },
         windows = {
             -- Upstream publishes only k0sctl-win-amd64.exe (no windows-arm64 asset).
             source = "https://github.com/k0sproject/k0sctl/releases/download/v${version}/k0sctl-win-${arch_alias}.exe",
-            ["latest"] = { ref = "0.33.1" },
+            ["latest"] = { ref = "0.34.0" },
             ["0.33.1"] = {
                 arch_alias = { x86_64 = "amd64" },
                 sha256 = {
                     x86_64 = "3c9dc070a8ab4080f497785826c4f7459fd5430fa9f57f6ec2c4e19d3e536b2e",
+                },
+            },
+            ["0.34.0"] = {
+                x86_64 = {
+                    url = "https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-win-amd64.exe",
+                    sha256 = "ad381839a21a2018cae7f2cddfdc40a06cff4e82028ddbc878e0769ddc9fee63",
                 },
             },
         },
