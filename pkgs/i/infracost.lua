@@ -58,7 +58,7 @@ package = {
     xpm = {
         linux = {
             source = "https://github.com/infracost/infracost/releases/download/v${version}/infracost-linux-${arch_alias}.tar.gz",
-            ["latest"] = { ref = "0.10.51" },
+            ["latest"] = { ref = "0.10.54" },
             ["0.10.51"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -66,10 +66,20 @@ package = {
                     aarch64 = "2ac5d00b54365c18aa148d0f715ed4f8548b0d158ca7409ebae0b7ab3f1e6663",
                 },
             },
+            ["0.10.54"] = {
+                x86_64 = {
+                    url = "https://github.com/infracost/infracost/releases/download/v0.10.54/infracost-linux-amd64.tar.gz",
+                    sha256 = "5345f721ec2df7b1ab851a3417906542b2379d01e6fd0f532a4f6d5361be529b",
+                },
+                aarch64 = {
+                    url = "https://github.com/infracost/infracost/releases/download/v0.10.54/infracost-linux-arm64.tar.gz",
+                    sha256 = "4bb5decfb7a188549dedae3f2d4dc835925635aff49158b775ac0485f2d9d50c",
+                },
+            },
         },
         macosx = {
             source = "https://github.com/infracost/infracost/releases/download/v${version}/infracost-darwin-${arch_alias}.tar.gz",
-            ["latest"] = { ref = "0.10.51" },
+            ["latest"] = { ref = "0.10.54" },
             ["0.10.51"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -77,15 +87,35 @@ package = {
                     aarch64 = "3c26767efa9cbd1b392ed2be7b67c3ac02401785387dd3a9954602ad0b4576c8",
                 },
             },
+            ["0.10.54"] = {
+                x86_64 = {
+                    url = "https://github.com/infracost/infracost/releases/download/v0.10.54/infracost-darwin-amd64.tar.gz",
+                    sha256 = "15ab2ab4ab8e46043011920031d7a6d50fd0951ae122fed7835308fbafbd7154",
+                },
+                aarch64 = {
+                    url = "https://github.com/infracost/infracost/releases/download/v0.10.54/infracost-darwin-arm64.tar.gz",
+                    sha256 = "fe78c703da3ffce4a4f5b25072913dd4b9f9b70cf11efe1e1bc1835e8d1f03f1",
+                },
+            },
         },
         windows = {
             source = "https://github.com/infracost/infracost/releases/download/v${version}/infracost-windows-${arch_alias}.zip",
-            ["latest"] = { ref = "0.10.51" },
+            ["latest"] = { ref = "0.10.54" },
             ["0.10.51"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
                     x86_64 = "f2b6d290d8e4214bfb23ed3b7fd85324dfe0552c689b1920ff0f7f70d374dd9d",
                     aarch64 = "17d41eda4c96c5166de3ad09b0646c29ac9c6397425e6ebad092e57a52c72513",
+                },
+            },
+            ["0.10.54"] = {
+                x86_64 = {
+                    url = "https://github.com/infracost/infracost/releases/download/v0.10.54/infracost-windows-amd64.zip",
+                    sha256 = "59bb8d4928f9a5a6803482f8c5d4df18520e52e33c4fdfe87c9e0333dbc16c38",
+                },
+                aarch64 = {
+                    url = "https://github.com/infracost/infracost/releases/download/v0.10.54/infracost-windows-arm64.zip",
+                    sha256 = "0768c9aa9c5e0ca9d5fcc5cbc763eef47d308a281e0f67001a849cf0c9a3281b",
                 },
             },
         },
