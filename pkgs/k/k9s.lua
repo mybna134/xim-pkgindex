@@ -58,7 +58,7 @@ package = {
     xpm = {
         linux = {
             source = "https://github.com/derailed/k9s/releases/download/v${version}/k9s_Linux_${arch_alias}.tar.gz",
-            ["latest"] = { ref = "0.51.0" },
+            ["latest"] = { ref = "0.60.0" },
             ["0.51.0"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -66,10 +66,20 @@ package = {
                     aarch64 = "3ee05c82e5f9198928a4e86133608ba6a2c10a2244d6a7789e820f78319d640c",
                 },
             },
+            ["0.60.0"] = {
+                x86_64 = {
+                    url = "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_amd64.tar.gz",
+                    sha256 = "5a85507b091a02d5891c90c2265d94f3ceb87b37bd9104f463fb919e7d71c53d",
+                },
+                aarch64 = {
+                    url = "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_arm64.tar.gz",
+                    sha256 = "02f77292730706f30448a7ed30024558505b889a8d04d0a33fbb89ee9a1d3acc",
+                },
+            },
         },
         macosx = {
             source = "https://github.com/derailed/k9s/releases/download/v${version}/k9s_Darwin_${arch_alias}.tar.gz",
-            ["latest"] = { ref = "0.51.0" },
+            ["latest"] = { ref = "0.60.0" },
             ["0.51.0"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -77,15 +87,35 @@ package = {
                     aarch64 = "9b8c0e8f461e5d33aeee43a67f5ef4aff646a008a786887b8266cbb153c610cc",
                 },
             },
+            ["0.60.0"] = {
+                x86_64 = {
+                    url = "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_amd64.tar.gz",
+                    sha256 = "2bce2cb1104d65a6d20ad96c336183b2d4f5f94664c751f5f95d946f650f4140",
+                },
+                aarch64 = {
+                    url = "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_arm64.tar.gz",
+                    sha256 = "5a4c07e8c3192791ff0a84b1a61741ae3991830bf01b5d4753d0427af147a3ed",
+                },
+            },
         },
         windows = {
             source = "https://github.com/derailed/k9s/releases/download/v${version}/k9s_Windows_${arch_alias}.zip",
-            ["latest"] = { ref = "0.51.0" },
+            ["latest"] = { ref = "0.60.0" },
             ["0.51.0"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
                     x86_64 = "bba299f1877913979831543a008f2e104995d2ea4ac8f23d7f49c0444857d973",
                     aarch64 = "a61c11ac1e9c64e02ce852dd43b630abafda8f0a2c5fd46c752a39f0670a0244",
+                },
+            },
+            ["0.60.0"] = {
+                x86_64 = {
+                    url = "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_amd64.zip",
+                    sha256 = "054cf1ccfb98971d7518ebe35006b1f61cf3e08cab16a7f82ee69d2cff01e226",
+                },
+                aarch64 = {
+                    url = "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip",
+                    sha256 = "da9f2eb499226185d6b65680dcf6cb87b01d777510ac34e555e45727b6a2897f",
                 },
             },
         },
