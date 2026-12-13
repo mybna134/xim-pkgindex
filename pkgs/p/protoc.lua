@@ -71,7 +71,7 @@ package = {
 
     xpm = {
         linux = {
-            ["latest"] = { ref = "36.2" },
+            ["latest"] = { ref = "37.0" },
             ["36.2"] = {
                 x86_64 = {
                     url = "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-linux-x86_64.zip",
@@ -82,9 +82,19 @@ package = {
                     sha256 = "8b8f18bd2b30346efbc698dd5a73dd7c805f3ef8380f6dfc95c768f3f1852f6a",
                 },
             },
+            ["37.0"] = {
+                x86_64 = {
+                    url = "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-x86_64.zip",
+                    sha256 = "afa8f4004b4c8f446c03359258f6819d57bf061e6a92d5d52b42949a28c6ba88",
+                },
+                aarch64 = {
+                    url = "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-aarch_64.zip",
+                    sha256 = "65c266336ad9eaa4ba9eea385ba33f226286dedb04f299bc428f359bafa78460",
+                },
+            },
         },
         macosx = {
-            ["latest"] = { ref = "36.2" },
+            ["latest"] = { ref = "37.0" },
             ["36.2"] = {
                 x86_64 = {
                     url = "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-osx-x86_64.zip",
@@ -95,13 +105,29 @@ package = {
                     sha256 = "9cd98a532c5c5e0c4161314de0225de27e4c8a323917b6ea7b1b714d3ae23466",
                 },
             },
+            ["37.0"] = {
+                x86_64 = {
+                    url = "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-osx-x86_64.zip",
+                    sha256 = "2ae4e1a0ca71e5739b744671869cce9fde774191d49da2fe88a945c2f8429cea",
+                },
+                aarch64 = {
+                    url = "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-osx-aarch_64.zip",
+                    sha256 = "72926acc267c6da43ae81b8d1ba099c700a6a453d517e44ee12980f05cd59be5",
+                },
+            },
         },
         windows = {
-            ["latest"] = { ref = "36.2" },
+            ["latest"] = { ref = "37.0" },
             ["36.2"] = {
                 x86_64 = {
                     url = "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-win64.zip",
                     sha256 = "f0c128dc0d8492eceece83bb459a4c0e316764b929ffbf1aa416357fd644edd3",
+                },
+            },
+            ["37.0"] = {
+                x86_64 = {
+                    url = "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-win64.zip",
+                    sha256 = "52c6d9c7e3172f1b4fdd4fe4701f6f743acd95a0cb8cbc8d780cf540ce98ec54",
                 },
             },
         },
