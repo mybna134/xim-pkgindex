@@ -38,7 +38,7 @@ package = {
     xpm = {
         linux = {
 
-            ["latest"] = { ref = "1.5.4" },
+            ["latest"] = { ref = "1.5.5" },
             ["1.5.0"] = {
                 url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.0/cc-connect-v1.5.0-linux-amd64.tar.gz",
                 sha256 = "72859035a1ee011b710204fc508de711838f919eb2ae6f104f1ddb3e5cd8ca87",
@@ -55,14 +55,14 @@ package = {
                 url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.3/cc-connect-v1.5.3-linux-amd64.tar.gz",
                 sha256 = "bb52caa4d3c601cfa41eece75819623423ce02a8dd554779913040a943fff358",
             },
-            ["1.5.4"] = {
-                url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-linux-amd64.tar.gz",
-                sha256 = "2026b1ed95f923ca78e7c0cfed61cbbaad913c3607a9ea9943207d96e328f3af",
+            ["1.5.5"] = {
+                url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-linux-amd64.tar.gz",
+                sha256 = "8fcc5729938167cc1c6fa3c4f97e1d33220f251f8801ab104de01c5d823f114e",
             },
         },
         macosx = {
 
-            ["latest"] = { ref = "1.5.4" },
+            ["latest"] = { ref = "1.5.5" },
             ["1.5.0"] = {
                 url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.0/cc-connect-v1.5.0-darwin-arm64.tar.gz",
                 sha256 = "458e7f1e783e87352fa402732d2b2da5072bbda286ec0fbd4dc01ed37b2084ce",
@@ -79,14 +79,14 @@ package = {
                 url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.3/cc-connect-v1.5.3-darwin-arm64.tar.gz",
                 sha256 = "a3bc1a7ab38acd6fbcddb05abf66c38f195c4bc129ecd7c9ff237897a6965159",
             },
-            ["1.5.4"] = {
-                url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-darwin-arm64.tar.gz",
-                sha256 = "c49be606c01720fb48380e57c7bde4151051853a869480c323126571154df063",
+            ["1.5.5"] = {
+                url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-darwin-arm64.tar.gz",
+                sha256 = "4e076abe47fc99ca518beec7f71b438683c0fe00b385dfbf4f55655092df235f",
             },
         },
         windows = {
 
-            ["latest"] = { ref = "1.5.4" },
+            ["latest"] = { ref = "1.5.5" },
             ["1.5.0"] = {
                 url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.0/cc-connect-v1.5.0-windows-amd64.zip",
                 sha256 = "1d0fdeffa6118ab0a942a3c3918930685bd7d4caef5d7311b0d8f605fad95763",
@@ -103,9 +103,9 @@ package = {
                 url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.3/cc-connect-v1.5.3-windows-amd64.zip",
                 sha256 = "311b2e92a0301c2bdbbdf49e506fe7ed866554279b9088b03ecb526f020cda0b",
             },
-            ["1.5.4"] = {
-                url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-windows-amd64.zip",
-                sha256 = "9a9ccb8ccc71539b298b10e22eb1f3b2965ab1ddc8c41eb7bea93137601166e0",
+            ["1.5.5"] = {
+                url = "https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-windows-amd64.zip",
+                sha256 = "b9230936b413daff2313397d5cfd701c1608ab3519a2a57ef8ea2b899d5bbec8",
             },
         },
     },
