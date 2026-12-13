@@ -64,7 +64,7 @@ package = {
     xpm = {
         linux = {
             source = "https://github.com/rclone/rclone/releases/download/v${version}/rclone-v${version}-linux-${arch_alias}.zip",
-            ["latest"] = { ref = "1.76.0" },
+            ["latest"] = { ref = "1.76.1" },
             ["1.76.0"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -72,10 +72,20 @@ package = {
                     aarch64 = "ee169016675e23a69d77240565133ff7dbc9b33d16fa8f7053d4af39f1eaeb78",
                 },
             },
+            ["1.76.1"] = {
+                x86_64 = {
+                    url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.zip",
+                    sha256 = "76e009a1d5d9325eeec3f9e0f6140c48f7b06a8cc66cec4d8ce8f1024ffa6c31",
+                },
+                aarch64 = {
+                    url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.zip",
+                    sha256 = "3eef4b7ed3f71f9d8c37ab63939caafb35f61441819bb91c53b4ce5c1181c698",
+                },
+            },
         },
         macosx = {
             source = "https://github.com/rclone/rclone/releases/download/v${version}/rclone-v${version}-osx-${arch_alias}.zip",
-            ["latest"] = { ref = "1.76.0" },
+            ["latest"] = { ref = "1.76.1" },
             ["1.76.0"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
@@ -83,15 +93,35 @@ package = {
                     aarch64 = "e72dc90b70f4947a7b72b61bde4a4fbba5777b2874fb448951ffdde67ebd0ab7",
                 },
             },
+            ["1.76.1"] = {
+                x86_64 = {
+                    url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-amd64.zip",
+                    sha256 = "e87e6578a46f1f4fc6c47f06cc998b738c6ef4499ead8409f1a85fef63386213",
+                },
+                aarch64 = {
+                    url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-arm64.zip",
+                    sha256 = "f8a11796fca19cf93e8f2ea9975c63ce976b48975af3f3ccf734441479eac292",
+                },
+            },
         },
         windows = {
             source = "https://github.com/rclone/rclone/releases/download/v${version}/rclone-v${version}-windows-${arch_alias}.zip",
-            ["latest"] = { ref = "1.76.0" },
+            ["latest"] = { ref = "1.76.1" },
             ["1.76.0"] = {
                 arch_alias = { x86_64 = "amd64", aarch64 = "arm64" },
                 sha256 = {
                     x86_64 = "8b4fd2737ade4e70c057ef4a49deb7cffe94b0fb9d7587c189d149823f21a1dc",
                     aarch64 = "c406c8a69a5a408e50624aa990fbb0a6266b3a4e83782a94de3cb96f50f86f10",
+                },
+            },
+            ["1.76.1"] = {
+                x86_64 = {
+                    url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-amd64.zip",
+                    sha256 = "dd427474e0cdb8bf1461c742340c893f153ec7bede92e5c1c80659248ec1dfa8",
+                },
+                aarch64 = {
+                    url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-arm64.zip",
+                    sha256 = "66b5f01604aa913284689a6b0c1111523c4d8317d47650232cf995a9fe50f805",
                 },
             },
         },
