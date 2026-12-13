@@ -80,7 +80,7 @@ package = {
     xpm = {
         linux = {
             source = "https://github.com/Ciao1019/ArcMD/releases/download/v${version}/arcmd-${version}-linux-${arch_alias}.tar.gz",
-            ["latest"] = { ref = "0.5.2" },
+            ["latest"] = { ref = "0.8.4" },
             ["0.5.0"] = {
                 x86_64 = {
                     url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.5.0/arcmd-0.5.0-linux-amd64.tar.gz",
@@ -98,20 +98,20 @@ package = {
                     aarch64 = "6a2b8909f6cb62c4e70e3c64ee41fbd14e9e04bb49899cfeb5fa8f6560eb2cc6",
                 },
             },
-            ["0.5.2"] = {
+            ["0.8.4"] = {
                 x86_64 = {
-                    url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.5.2/arcmd-0.5.2-linux-amd64.tar.gz",
-                    sha256 = "f36092f934182649b333ca75b54bf0a3eee1fc6a7b32217e828d980ce5529fa4",
+                    url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.8.4/arcmd-0.8.4-linux-amd64.tar.gz",
+                    sha256 = "5e9cdaf9084e5ed3ea5d39329b51625d6332a700f8472285ef7a99991f8d5a09",
                 },
                 aarch64 = {
-                    url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.5.2/arcmd-0.5.2-linux-arm64.tar.gz",
-                    sha256 = "3171316432a60235c5bc2c66989d0fe0eb3039c4e06de5c5193e4cf6f6668349",
+                    url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.8.4/arcmd-0.8.4-linux-arm64.tar.gz",
+                    sha256 = "fada532fdec54f251a98b31e7bfd798860f9159d7c4c4f0f52be051bd44af2f3",
                 },
             },
         },
         macosx = {
             source = "https://github.com/Ciao1019/ArcMD/releases/download/v${version}/arcmd-${version}-darwin-${arch_alias}.tar.gz",
-            ["latest"] = { ref = "0.5.2" },
+            ["latest"] = { ref = "0.8.4" },
             ["0.5.0"] = {
                 x86_64 = {
                     url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.5.0/arcmd-0.5.0-darwin-amd64.tar.gz",
@@ -129,20 +129,20 @@ package = {
                     aarch64 = "036f100e1f00e2ffc395cc3ac223f949aae80a9b6cb73ac8d67122061c2112d6",
                 },
             },
-            ["0.5.2"] = {
+            ["0.8.4"] = {
                 x86_64 = {
-                    url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.5.2/arcmd-0.5.2-darwin-amd64.tar.gz",
-                    sha256 = "7f9ca58762df6fa3931481add5422811d97ce3cfea18f9f12aa1484fa59762b9",
+                    url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.8.4/arcmd-0.8.4-darwin-amd64.tar.gz",
+                    sha256 = "deeb22aee71709d741a787522eff101ceeac2ef5a574bba3123e6aefbab17f9e",
                 },
                 aarch64 = {
-                    url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.5.2/arcmd-0.5.2-darwin-arm64.tar.gz",
-                    sha256 = "744d8e1681e03c036c981835f57fbeb805209be306651be8d60b3d3ddb326d5c",
+                    url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.8.4/arcmd-0.8.4-darwin-arm64.tar.gz",
+                    sha256 = "3846e0edb90deaaeaf61acb8672a7707d7fae8918fca7d8efa197ab393179186",
                 },
             },
         },
         windows = {
             source = "https://github.com/Ciao1019/ArcMD/releases/download/v${version}/arcmd-${version}-windows-${arch_alias}.zip",
-            ["latest"] = { ref = "0.5.2" },
+            ["latest"] = { ref = "0.8.4" },
             ["0.5.0"] = {
                 x86_64 = {
                     url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.5.0/arcmd-0.5.0-windows-amd64.zip",
@@ -155,10 +155,10 @@ package = {
                     x86_64 = "890452d64234acd43d0e5057397c1efb8a7792f5510c708c39c55e4020ca0117",
                 },
             },
-            ["0.5.2"] = {
+            ["0.8.4"] = {
                 x86_64 = {
-                    url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.5.2/arcmd-0.5.2-windows-amd64.zip",
-                    sha256 = "8c741d28c3dd7e1e4e97b0b4afc2cfb0660e0c6da376ad518ee1866afb300348",
+                    url = "https://github.com/Ciao1019/ArcMD/releases/download/v0.8.4/arcmd-0.8.4-windows-amd64.zip",
+                    sha256 = "413d3ac0efcd2ead47831358287a5ac51372dcc287188f84faa658749e78ff3a",
                 },
             },
         },
